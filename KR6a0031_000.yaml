@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0031/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 一切流攝守因經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0031.xml
+    old_id: T01n0031
+hash: sha256:ebe2c647f7134956e67d16021657ea702c7b27839822699b9b30cfe7315db600

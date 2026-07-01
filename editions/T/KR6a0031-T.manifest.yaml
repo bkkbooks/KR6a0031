@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6a0031/T/v1
+canonical_location: https://kanripo.org/bkk/KR6a0031/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 一切流攝守因經
+  identifiers:
+    krp: KR6a0031
+    cbeta: T01n0031
+    cbeta_old_id: T01n0031
+    authorityid: CA0003721
+    json_key: T0031
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0031.xml
+    old_id: T01n0031
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0031_000-T.yaml, hash: 'sha256:ebe2c647f7134956e67d16021657ea702c7b27839822699b9b30cfe7315db600'}
+  - {seq: 1, filename: KR6a0031_001-T.yaml, hash: 'sha256:1e3ea8d9fd7a783f9173ab11da1c0e648cdb3fa70b4cdb2cc7eb6e219acaedc7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0031_000-T.markers.yaml, hash: 'sha256:7aec4ead5d9ccc7a60edb4e229fad407582e92844ef2381c09885ec91534c7ac'}
+  - {seq: 1, role: markers, filename: assets/KR6a0031_001-T.markers.yaml, hash: 'sha256:2b0fae64484e8fdfdfcbfd24ef33b62d59791c61f00493fd70689cdf48766608'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0031_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1862
+  label: 佛說一切流攝守因經
+  type: juan
+  level: 1
+hash: sha256:c43f92d7b11a1ebc4c5b34070fb38f88756ed7d865be660f00c9b6545f6e02d6
