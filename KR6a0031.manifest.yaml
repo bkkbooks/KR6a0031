@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0031/v1
 canonical_location: https://kanripo.org/bkk/KR6a0031/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 一切流攝守因經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0031_000.yaml, hash: 'sha256:ebe2c647f7134956e67d16021657ea702c7b27839822699b9b30cfe7315db600'}
-  - {seq: 1, filename: KR6a0031_001.yaml, hash: 'sha256:1e3ea8d9fd7a783f9173ab11da1c0e648cdb3fa70b4cdb2cc7eb6e219acaedc7'}
+  - {seq: 1, filename: KR6a0031_001.yaml, hash: 'sha256:afad689f4fe4494fb0315f8d53cf81a5582b8c28248201c212a615e384841701'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0031_000.markers.yaml, hash: 'sha256:03c797ca7fb5739bcec39f46213de80bf7b147b87b570bf55d099e08f898edce'}
-  - {seq: 1, role: markers, filename: assets/KR6a0031_001.markers.yaml, hash: 'sha256:afd2a2680ba11811c7c8d5bd2cded752201fa0e6feb1b5b30bf8475fe96c84d2'}
+  - {seq: 1, role: markers, filename: assets/KR6a0031_001.markers.yaml, hash: 'sha256:0d7e0103dd259a0949c16c8ec80ef238cefae36c81216620e18d00b62374a9f9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說一切流攝守因經
   type: juan
   level: 1
-hash: sha256:209cf505895732263357c69d9bd7674e7ca4d96cafc372bccae79b6833aef85f
+hash: sha256:12f629ff44775dcfe71216ddfe5f600f583a551de2ec34c7499d416466173796
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
