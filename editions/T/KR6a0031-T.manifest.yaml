@@ -22,7 +22,7 @@ assets:
   - {seq: 0, filename: KR6a0031_000-T.yaml, hash: 'sha256:ebe2c647f7134956e67d16021657ea702c7b27839822699b9b30cfe7315db600'}
   - {seq: 1, filename: KR6a0031_001-T.yaml, hash: 'sha256:1e3ea8d9fd7a783f9173ab11da1c0e648cdb3fa70b4cdb2cc7eb6e219acaedc7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0031_000-T.markers.yaml, hash: 'sha256:7aec4ead5d9ccc7a60edb4e229fad407582e92844ef2381c09885ec91534c7ac'}
+  - {seq: 0, role: markers, filename: assets/KR6a0031_000-T.markers.yaml, hash: 'sha256:b16249c75851225fa1cdc1b04c17ac32d16d3a7b786e09001ea58f058af3ca4e'}
   - {seq: 1, role: markers, filename: assets/KR6a0031_001-T.markers.yaml, hash: 'sha256:2b0fae64484e8fdfdfcbfd24ef33b62d59791c61f00493fd70689cdf48766608'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 佛說一切流攝守因經
   type: juan
   level: 1
-hash: sha256:c43f92d7b11a1ebc4c5b34070fb38f88756ed7d865be660f00c9b6545f6e02d6
+hash: sha256:d4269268987b5457cf9bd6b14b1abd702b1b7c0d666252b8b6eeb1d5dc1fa33b
